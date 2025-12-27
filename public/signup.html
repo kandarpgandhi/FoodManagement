@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Management - Sign Up</title>
+
+    <link rel="stylesheet" href="/navbar.css">
+    <link rel="stylesheet" href="/signup.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="signup-container">
+
+        <div class="signup-toggle">
+            <button id="donorBtn" class="active">Donor Sign Up</button>
+            <button id="ngoBtn">NGO Sign Up</button>
+        </div>
+
+        <form id="donorForm" class="signup-form">
+            <h2>Donor Sign Up</h2>
+
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+            <input type="text" placeholder="City" required>
+            <input type="text" placeholder="Pin Code" required>
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit">Register as Donor</button>
+        </form>
+
+
+        <form id="ngoForm" class="signup-form hidden">
+            <h2>NGO Sign Up</h2>
+
+            <input type="text" placeholder="NGO Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone" required>
+            <input type="text" placeholder="City" required>
+            <input type="text" placeholder="Pin Code" required>
+            <input type="number" placeholder="Year Started" required>
+            <input type="password" placeholder="Password" required>
+
+            <button type="submit">Register as NGO</button>
+        </form>
+
+    </div>
+
+    <script src="/navbar.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="/signup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Donate Food</title>
+    <link rel="stylesheet" href="donate.css">
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #2c3e50;
+            padding: 12px 20px;
+            color: white;
+        }
+
+        .brand {
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+        }
+
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+
+        .search-box {
+            padding: 6px 8px;
+            border-radius: 4px;
+            border: none;
+        }
+
+        .welcome {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <h1>Donate Food</h1>
+    <form id="donateForm">
+        <label for="donorName">Donor Name (optional):</label>
+        <input type="text" id="donorName" name="donorName" placeholder="Your name or leave blank">
+
+
+        <label for="contactDetails">Contact Details:</label>
+        <input type="text" id="contactDetails" name="contactDetails" placeholder="Phone / Email">
+
+
+        <label for="foodType">Food Type:</label>
+        <select id="foodType" name="foodType">
+            <option value="Veg">Veg</option>
+            <option value="Non-Veg">Non-Veg</option>
+        </select>
+
+
+        <label for="availableHours">Available for how many hours?</label>
+        <input type="number" id="availableHours" name="availableHours" min="1" placeholder="3">
+
+
+        <label for="foodPlates">Number of People / Plates:</label>
+        <input type="number" id="foodPlates" name="foodPlates" min="1" placeholder="10">
+
+
+        <p>Delivery Option:</p>
+        <label>
+            <input type="radio" name="deliveryOption" value="pickup" checked>
+            Pick up by NGO
+        </label>
+        <label>
+            <input type="radio" name="deliveryOption" value="self">
+            Delivered by Donor
+        </label>
+
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" placeholder="Your address"></textarea>
+
+        <button type="submit">Donate</button>
+    </form>
+    <script src="/navbar.js"></script>
+    <script src="donate.js"></script>
+
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <p>Thank you for your donation! ❤️</p>
+            <button id="modalOkBtn">OK</button>
+        </div>
+    </div>
+</body>
+
+</html>

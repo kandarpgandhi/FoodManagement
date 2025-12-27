@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>My Profile</title>
+
+    <link rel="stylesheet" href="/navbar.css">
+    <link rel="stylesheet" href="/profile.css">
+</head>
+
+<body>
+
+    <div id="navbar"></div>
+
+    <div class="profile-container">
+        <h2>My Profile</h2>
+
+        <form id="profileForm">
+            <input type="text" id="name" placeholder="Name" required />
+            <input type="text" id="phone" placeholder="Phone" />
+            <input type="text" id="city" placeholder="City" />
+            <input type="text" id="pinCode" placeholder="Pin Code" />
+
+            <button type="submit">Update Profile</button>
+        </form>
+
+        <hr />
+
+        <div id="historySection"></div>
+        <button id="downloadHistoryBtn">Download History (CSV)</button>
+
+    </div>
+
+    <script src="/navbar.js"></script>
+    <script src="/profile.js"></script>
+</body>
+
+</html>
